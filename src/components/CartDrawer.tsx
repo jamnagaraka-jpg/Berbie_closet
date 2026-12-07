@@ -129,7 +129,9 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({ onNavigate }) => {
                     alt={item.product.name}
                     className="w-18 h-24 sm:w-20 sm:h-26 object-cover shrink-0 bg-[#211b11] rounded-xs"
                     onError={(e) => {
-                      (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${item.product.id}.jpg`;
+                      if (item.product.id <= 9) {
+                        (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${item.product.id}.jpg`;
+                      }
                     }}
                   />
 

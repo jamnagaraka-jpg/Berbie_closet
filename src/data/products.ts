@@ -108,6 +108,56 @@ export const PRODUCTS: Product[] = [
     ig: 'Dev2d0DgUAp',
     image: '/instagram-collection/look-09.jpg',
     instagramUrl: `${IG_BASE}Dev2d0DgUAp/`
+  },
+  {
+    id: 10,
+    name: 'Blush Gingham Midi Dress',
+    category: 'DRESSES',
+    note: 'Pink gingham halter dress with bow collar & eyelet hem',
+    sizes: '10–14',
+    ig: '',
+    image: '/assets/aistudio/IMG-20261207-WA0016_0c1ed8d9.jpg',
+    instagramUrl: INSTAGRAM_URL
+  },
+  {
+    id: 11,
+    name: 'Midnight Floral Corset Gown',
+    category: 'DRESSES',
+    note: 'Strapless botanical-print maxi gown with structured bodice',
+    sizes: '10–14',
+    ig: '',
+    image: '/assets/aistudio/IMG-20261207-WA0018_03fe1d79.jpg',
+    instagramUrl: INSTAGRAM_URL
+  },
+  {
+    id: 12,
+    name: 'Sequin Floral Mini Look',
+    category: 'OUTFITS',
+    note: 'Ivory fitted top styled with embellished floral mini skirt',
+    sizes: '10–14',
+    ig: '',
+    image: '/assets/aistudio/IMG-20261207-WA0015_949c7f79.jpg',
+    instagramUrl: INSTAGRAM_URL
+  },
+  {
+    id: 13,
+    name: 'Rose Paisley Tie-Front Maxi',
+    category: 'DRESSES',
+    note: 'Blush paisley cutout maxi dress with tie-front neckline',
+    sizes: '10–14',
+    ig: '',
+    image: '/assets/aistudio/IMG-20261207-WA0017_7b61b228.jpg',
+    instagramUrl: INSTAGRAM_URL
+  },
+  {
+    id: 14,
+    name: 'Champagne Lace Halter Dress',
+    category: 'DRESSES',
+    note: 'Golden champagne floral lace dress with handkerchief hem',
+    sizes: '10–14',
+    ig: '',
+    image: '/assets/aistudio/IMG-20261207-WA0014_04869c05.jpg',
+    instagramUrl: INSTAGRAM_URL
   }
 ];
 

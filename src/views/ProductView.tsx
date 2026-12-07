@@ -46,10 +46,12 @@ export const ProductView: React.FC<ProductViewProps> = ({ productId, onNavigate 
           alt={product.name}
           className="bc-product-hero-image"
           onError={(e) => {
-            (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${product.id}.jpg`;
+            if (product.id <= 9) {
+              (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${product.id}.jpg`;
+            }
           }}
         />
-        <span className="bc-media-pill">0{product.id} · {product.category}</span>
+        <span className="bc-media-pill">{String(product.id).padStart(2, '0')} · {product.category}</span>
       </div>
 
       {/* Product Details */}
@@ -134,7 +136,7 @@ export const ProductView: React.FC<ProductViewProps> = ({ productId, onNavigate 
             rel="noreferrer"
           >
             <Instagram className="w-4 h-4 text-[#c6a15b]" />
-            <span>Watch Reel on Instagram ↗</span>
+            <span>{product.ig ? 'Watch Reel on Instagram ↗' : 'View on Instagram ↗'}</span>
           </a>
         </div>
 

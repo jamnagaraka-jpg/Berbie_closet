@@ -62,7 +62,9 @@ export const BagView: React.FC<BagViewProps> = ({ onNavigate }) => {
                   alt={item.product.name}
                   className="bc-bag-img"
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${item.product.id}.jpg`;
+                    if (item.product.id <= 9) {
+                      (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${item.product.id}.jpg`;
+                    }
                   }}
                 />
 

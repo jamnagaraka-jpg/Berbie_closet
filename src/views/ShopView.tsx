@@ -5,7 +5,7 @@ interface ShopViewProps {
   onNavigate: (page: string, params?: { id?: number }) => void;
 }
 
-const CATEGORIES = ['ALL', 'OUTFITS', 'CO-ORDS', 'DENIM', 'TOPS', 'JACKETS'] as const;
+const CATEGORIES = ['ALL', 'DRESSES', 'OUTFITS', 'CO-ORDS', 'DENIM', 'TOPS', 'JACKETS'] as const;
 
 export const ShopView: React.FC<ShopViewProps> = ({ onNavigate }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
@@ -59,11 +59,13 @@ export const ShopView: React.FC<ShopViewProps> = ({ onNavigate }) => {
                 alt={p.name}
                 loading="lazy"
                 onError={(e) => {
-                  (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${p.id}.jpg`;
+                  if (p.id <= 9) {
+                    (e.currentTarget as HTMLImageElement).src = `/assets/img/collection/look-0${p.id}.jpg`;
+                  }
                 }}
               />
               <span className="bc-product-index">
-                0{p.id}
+                {String(p.id).padStart(2, '0')}
               </span>
               <span className="bc-quick-add">
                 View piece ↗
@@ -79,11 +81,7 @@ export const ShopView: React.FC<ShopViewProps> = ({ onNavigate }) => {
             </div>
 
             <div className="bc-preview-note">
-              {p.id === 9
-                ? 'FROM OUR INSTAGRAM COLLECTION'
-                : p.sizes
-                ? `AVAILABLE SIZES ${p.sizes}`
-                : 'LIMITED RUN'}
+              {p.sizes ? `AVAILABLE SIZES ${p.sizes}` : 'LIMITED RUN'}
             </div>
           </article>
         ))}
